@@ -2,3 +2,14 @@ This mod has 3 modules:
 - **AIHelper**, basically handles the data being sent back and forth to the game server. Everything related to pathfinding can be found here. The majority of the code here is Python 3.8.
 - **navigation**, the UI module. Typically compiled using vuicc.
 - **bf3_bots_bot** (previously named 'squarerfive_bots_mod'), the base mod that interfaces with the other two modules. 
+
+To install AIHelper, head to the releases page (https://github.com/SquarerFive/bf3-bots/releases) and download AIHelper-binaries.zip for the latest version. Extract it and then run `AIHelper.exe runserver --noreload` in that directory (you may create a batch file for this, or run it in CMD).
+
+For bf3_bots_mod, copy that folder into your server instance path/Admin/Mods/. Then add bf3_bots_mod to your modlist.txt file. Read the documentation on Venice Unleashed if you are still unsure about installing a mod.
+
+Start your BF3 server, then join the server using your BF3 client. You should see a navigation bar with a few options. 
+
+Hold down F1 to focus all input onto the UI, then click 'Login' to Register (or login into) your account (this is done to stop random players from messing with the server settings). 
+
+You should be logged in once registered, open the menu on the top-left and then click 'Projects'. Inside each project there is a set of nav-meshes available for a each map with seperate loadout configs. Click 'set active' to assign a project to the server. The navmesh should automatically load (if it's generated for the current map).
+
