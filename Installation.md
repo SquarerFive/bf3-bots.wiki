@@ -11,5 +11,9 @@ Start your BF3 server, then join the server using your BF3 client. You should se
 
 Hold down F1 to focus all input onto the UI, then click 'Login' to Register (or login into) your account (this is done to stop random players from messing with the server settings). 
 
-You should be logged in once registered, open the menu on the top-left and then click 'Projects'. Inside each project there is a set of nav-meshes available for a each map with seperate loadout configs. Click 'set active' to assign a project to the server. The navmesh should automatically load (if it's generated for the current map).
+You should be logged in once registered, open the menu on the top left, and then click 'Projects'. Inside each project, there is a set of nav-meshes available for each map with separate loadout configs. Click 'set active' to assign a project to the server. The navmesh should automatically load (if it's generated for the current map).
+
+To spawn in bots, use the command `!add_bots <num_bots>`.
+
+Then to get the bots moving, you'll need to start a separate task: `AIHelper.exe startcomputetask`. This runs separately to the server so the game itself can stay synchronized with the server without any interruption.
 
